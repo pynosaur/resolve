@@ -1,0 +1,5 @@
+name: resolve
+version: 0.1.0
+author: @spacemany2k38
+description: Resolve hostnames to addresses and addresses back to hostnames
+type: cli-tool
